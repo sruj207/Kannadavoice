@@ -13,10 +13,5 @@ datasets/
 ComfyUI/
 scripts/svara-tts-inference/
 
-# Runtime logs & generated audio binaries
+# Runtime logs
 logs/
-outputs/audio/
-*.wav
-*.flac
-*.mp3
-*.pcm

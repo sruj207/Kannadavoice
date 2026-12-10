@@ -1,0 +1,15 @@
+[
+  {
+    "name": "custom",
+    "text": "ನಮಸ್ಕಾರ, ನಿಮ್ಮನ್ನು ಭೇಟಿಯಾಗಿದ್ದು ತುಂಬಾ ಸಂತೋಷವಾಗಿದೆ.",
+    "file": "F:\\AI\\Projects\\Srujan\\kannadavoice\\outputs\\audio\\custom_kannada_male.wav",
+    "generation_time_s": 24.336,
+    "audio_duration_s": 4.693,
+    "rtf": 5.185,
+    "generated_tokens": 386,
+    "chunks": 1,
+    "allocated_mib": 6380.7,
+    "reserved_mib": 6748.0,
+    "max_allocated_mib": 6521.5
+  }
+]
