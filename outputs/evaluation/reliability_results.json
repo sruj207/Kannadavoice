@@ -1,0 +1,89 @@
+[
+  {
+    "test": "invalid_model_path",
+    "passed": true,
+    "detail": "OSError"
+  },
+  {
+    "test": "chunk_long_kannada",
+    "passed": true,
+    "detail": "chunks=3"
+  },
+  {
+    "test": "empty_input",
+    "passed": true,
+    "detail": "Raised ValueError"
+  },
+  {
+    "test": "mixed_kn_en",
+    "passed": true,
+    "generation_time_s": 25.688,
+    "audio_duration_s": 5.461,
+    "rtf": 4.704,
+    "generated_tokens": 449,
+    "chunks": 1,
+    "allocated_mib": 6380.7,
+    "reserved_mib": 6818.0,
+    "max_allocated_mib": 6541.9
+  },
+  {
+    "test": "punctuation",
+    "passed": true,
+    "generation_time_s": 8.161,
+    "audio_duration_s": 4.779,
+    "rtf": 1.708,
+    "generated_tokens": 393,
+    "chunks": 1,
+    "allocated_mib": 6380.7,
+    "reserved_mib": 6818.0,
+    "max_allocated_mib": 6521.8
+  },
+  {
+    "test": "long_paragraph",
+    "passed": true,
+    "generation_time_s": 30.823,
+    "audio_duration_s": 18.211,
+    "rtf": 1.693,
+    "generated_tokens": 1486,
+    "chunks": 2,
+    "allocated_mib": 6380.7,
+    "reserved_mib": 7164.0,
+    "max_allocated_mib": 6693.7
+  },
+  {
+    "test": "unsupported_symbols",
+    "passed": true,
+    "generation_time_s": 10.641,
+    "audio_duration_s": 6.229,
+    "rtf": 1.708,
+    "generated_tokens": 512,
+    "chunks": 1,
+    "allocated_mib": 6380.7,
+    "reserved_mib": 7164.0,
+    "max_allocated_mib": 6564.6
+  },
+  {
+    "test": "repeat_run_1",
+    "passed": true,
+    "generation_time_s": 7.887,
+    "audio_duration_s": 4.608,
+    "rtf": 1.712,
+    "generated_tokens": 379,
+    "chunks": 1,
+    "allocated_mib": 6380.7,
+    "reserved_mib": 7164.0,
+    "max_allocated_mib": 6516.7
+  },
+  {
+    "test": "repeat_run_2",
+    "passed": true,
+    "generation_time_s": 7.99,
+    "audio_duration_s": 4.608,
+    "rtf": 1.734,
+    "generated_tokens": 379,
+    "chunks": 1,
+    "allocated_mib": 6380.7,
+    "reserved_mib": 7164.0,
+    "max_allocated_mib": 6516.7
+  }
+]

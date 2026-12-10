@@ -1,0 +1,15 @@
+# Windows-native PyTorch + Svara-TTS v1 inference dependencies
+# Install PyTorch CUDA 12.8+ first:
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128
+transformers>=4.45.0
+accelerate
+safetensors
+snac
+soundfile
+numpy
+scipy
+pyyaml
+langcodes
+language_data
+huggingface_hub
+hf-transfer

@@ -1,0 +1,67 @@
+[
+  {
+    "file": "01_greeting_kannada_female.wav",
+    "sample_rate": 24000,
+    "duration_s": 5.12,
+    "peak_dbfs": -17.23,
+    "rms_dbfs": -30.39,
+    "dc_offset": 1e-06,
+    "clipped_samples": 0,
+    "silence_ratio": 0.518,
+    "leading_silence_s": 0.58,
+    "trailing_silence_s": 0.314,
+    "click_spikes": 0
+  },
+  {
+    "file": "02_intro_kannada_female.wav",
+    "sample_rate": 24000,
+    "duration_s": 7.595,
+    "peak_dbfs": -17.56,
+    "rms_dbfs": -31.56,
+    "dc_offset": -2.4e-05,
+    "clipped_samples": 0,
+    "silence_ratio": 0.563,
+    "leading_silence_s": 1.017,
+    "trailing_silence_s": 0.191,
+    "click_spikes": 0
+  },
+  {
+    "file": "03_project_kannada_female.wav",
+    "sample_rate": 24000,
+    "duration_s": 7.68,
+    "peak_dbfs": -15.89,
+    "rms_dbfs": -30.92,
+    "dc_offset": -7e-06,
+    "clipped_samples": 0,
+    "silence_ratio": 0.525,
+    "leading_silence_s": 0.854,
+    "trailing_silence_s": 0.401,
+    "click_spikes": 0
+  },
+  {
+    "file": "04_welcome_kannada_female.wav",
+    "sample_rate": 24000,
+    "duration_s": 4.864,
+    "peak_dbfs": -16.11,
+    "rms_dbfs": -32.49,
+    "dc_offset": -1.6e-05,
+    "clipped_samples": 0,
+    "silence_ratio": 0.682,
+    "leading_silence_s": 0.574,
+    "trailing_silence_s": 0.537,
+    "click_spikes": 0
+  },
+  {
+    "file": "custom_kannada_male.wav",
+    "sample_rate": 24000,
+    "duration_s": 4.693,
+    "peak_dbfs": -1.78,
+    "rms_dbfs": -17.24,
+    "dc_offset": -3.2e-05,
+    "clipped_samples": 0,
+    "silence_ratio": 0.318,
+    "leading_silence_s": 0.264,
+    "trailing_silence_s": 0.273,
+    "click_spikes": 0
+  }
+]

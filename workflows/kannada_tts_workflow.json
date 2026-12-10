@@ -1,0 +1,157 @@
+{
+  "last_node_id": 5,
+  "last_link_id": 4,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "SvaraTTSLoader",
+      "pos": [60, 120],
+      "size": [340, 160],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "svara_model",
+          "type": "SVARA_MODEL",
+          "links": [1],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SvaraTTSLoader"
+      },
+      "widgets_values": [
+        "F:\\AI\\Projects\\Srujan\\kannadavoice\\models\\svara",
+        "F:\\AI\\Projects\\Srujan\\kannadavoice\\models\\snac",
+        "cuda",
+        "bfloat16",
+        "sdpa"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "SvaraTTSGenerate",
+      "pos": [460, 120],
+      "size": [420, 340],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "svara_model",
+          "type": "SVARA_MODEL",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "audio",
+          "type": "AUDIO",
+          "links": [2, 3, 4],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SvaraTTSGenerate"
+      },
+      "widgets_values": [
+        "ನಮಸ್ಕಾರ, ನಿಮ್ಮನ್ನು ಭೇಟಿಯಾಗಿದ್ದು ತುಂಬಾ ಸಂತೋಷವಾಗಿದೆ. ಇಂದು ನಾವು ಕನ್ನಡ ಪಠ್ಯದಿಂದ ನೈಸರ್ಗಿಕ ಧ್ವನಿಯನ್ನು ರಚಿಸುವ ವ್ಯವಸ್ಥೆಯನ್ನು ನಿರ್ಮಿಸುತ್ತಿದ್ದೇವೆ.",
+        "Kannada (Female)",
+        "none",
+        200,
+        120,
+        0.75,
+        0.9,
+        1.1,
+        2048,
+        42
+      ]
+    },
+    {
+      "id": 3,
+      "type": "PreviewAudio",
+      "pos": [940, 80],
+      "size": [320, 90],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "audio",
+          "type": "AUDIO",
+          "link": 2
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "PreviewAudio"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 4,
+      "type": "SaveAudio",
+      "pos": [940, 220],
+      "size": [320, 110],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "audio",
+          "type": "AUDIO",
+          "link": 3
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "SaveAudio"
+      },
+      "widgets_values": [
+        "audio/kannada_tts"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "SvaraAudioExport",
+      "pos": [940, 380],
+      "size": [320, 100],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "audio",
+          "type": "AUDIO",
+          "link": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "wav_path",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SvaraAudioExport"
+      },
+      "widgets_values": [
+        "kannada_tts",
+        "F:\\AI\\Projects\\Srujan\\kannadavoice\\outputs\\audio"
+      ]
+    }
+  ],
+  "links": [
+    [1, 1, 0, 2, 0, "SVARA_MODEL"],
+    [2, 2, 0, 3, 0, "AUDIO"],
+    [3, 2, 0, 4, 0, "AUDIO"],
+    [4, 2, 0, 5, 0, "AUDIO"]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {},
+  "version": 0.4
+}
